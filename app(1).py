@@ -178,14 +178,6 @@ if submitted:
             "or increase transmitter power."
         )
 
-    with st.expander("Formulas used"):
-        st.latex(r"\\text{Fiber loss} = \\alpha \\times L")
-        st.latex(r"\\text{Splice loss} = \\text{loss per splice} \\times \\text{number of splices}")
-        st.latex(r"\\text{Connector loss} = \\text{loss per connector} \\times \\text{number of connectors}")
-        st.latex(r"\\text{Total loss} = \\text{Fiber loss} + \\text{Splice loss} + \\text{Connector loss}")
-        st.latex(r"P_r = P_t - \\text{Total loss}")
-        st.latex(r"L_{max} = \\frac{P_t-P_{r,min}-\\text{fixed losses}}{\\alpha}")
-
     st.info(
         "*Unlimited maximum distance is shown when attenuation is zero and fixed losses "
         "still satisfy the receiver sensitivity. This is an ideal simplified model."
